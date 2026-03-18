@@ -1,0 +1,13 @@
+{
+  "languages": {
+    "CSharp": {
+      "indent_guides": {
+        "background_coloring": "indent_aware",
+      },
+    },
+  },
+  "prettier": {
+    "allowed": true,
+  },
+  "semantic_tokens": "full",
+}

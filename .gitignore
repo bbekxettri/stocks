@@ -1,0 +1,55 @@
+## ✅ CRITICAL - BINARY FILES TO IGNORE ##
+# Build results and compiled binaries
+[Bb]in/
+[Oo]bj/
+**/bin/
+**/obj/
+*.dll
+*.exe
+*.pdb
+*.lib
+*.so
+*.dylib
+*.nupkg
+*.snupkg
+
+# Test results and coverage
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.trx
+*.coverage
+*.coveragexml
+BenchmarkDotNet.Artifacts/
+coverage*.json
+coverage*.xml
+coverage*.info
+
+# Visual Studio cache files (can contain binary data)
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.cache
+*.csproj.user
+
+# Package folders - binary dependencies
+**/packages/*
+!**/packages/build/
+*.nupkg
+packages/
+
+# Publish outputs - contain compiled binaries
+publish/
+*.pubxml
+*.publishproj
+*.azurePubxml
+PublishScripts/
+
+# Database files - often binary
+*.mdf
+*.ldf
+*.ndf
+
+# IIS outputs
+App_Data/
