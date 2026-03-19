@@ -13,6 +13,7 @@ namespace api.Interfaces
         Task<Stock?> UpdateAsync(int id,UpdateStockDto stockModel);
         Task<Stock?> DeleteAsync(int id);
         Task<bool> StockExists(int stockId);
+        Task<Stock?> GetBySymbolAsync(string symbol);
         
 
     }

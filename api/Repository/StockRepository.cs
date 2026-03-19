@@ -100,5 +100,10 @@ namespace api.Repository
         {
             return _context.Stocks.AnyAsync(s => s.Id == stockId);
         }
+
+        public async Task<Stock?> GetBySymbolAsync(string symbol)
+        {
+            return await _context.Stocks.FirstOrDefaultAsync(s => s.Symbol.ToLower() == symbol.ToLower());
+        }
     }
 }
