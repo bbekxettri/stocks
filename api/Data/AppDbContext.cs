@@ -1,9 +1,11 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using api.Models;
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 
 namespace api.Data;
 
-public class AppDbContext : DbContext
+public class AppDbContext : IdentityDbContext<AppUser>
+
 {
     public AppDbContext(DbContextOptions options) : base(options)
     {
